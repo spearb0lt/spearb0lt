@@ -207,7 +207,7 @@ https://www.researchgate.net/profile/Shubhro-Dev
 ## Open Source Contributions
 
 <a href="https://github.com/sktime/skpro/pulls?q=is%3Apr+author%3Aspearb0lt+is%3Amerged"><img src="assets/sktime-contributor.svg" height="32" alt="@sktime OSS contributor"></a>
-
+<!--
 | Repo | Contribution | Status |
 | :-- | :-- | :-- |
 | **[sktime/skpro](https://github.com/sktime/skpro)** | Explicit formulae (`pdf`, `cdf`, `ppf`, `mean`, `var`) in the `ChiSquared` distribution docs. | [![#1206](https://img.shields.io/github/issues/detail/state/sktime/skpro/1206?label=%231206)](https://github.com/sktime/skpro/pull/1206) |
@@ -215,7 +215,7 @@ https://www.researchgate.net/profile/Shubhro-Dev
 | **[sktime/sktime](https://github.com/sktime/sktime)** | Integer forecasting horizon (`fh=36` instead of `np.arange(1, 37)`) across three tutorial notebooks. | [![#11420](https://img.shields.io/github/issues/detail/state/sktime/sktime/11420?label=%2311420)](https://github.com/sktime/sktime/pull/11420) [![#11421](https://img.shields.io/github/issues/detail/state/sktime/sktime/11421?label=%2311421)](https://github.com/sktime/sktime/pull/11421) [![#11422](https://img.shields.io/github/issues/detail/state/sktime/sktime/11422?label=%2311422)](https://github.com/sktime/sktime/pull/11422) |
 
 ---
-
+-->
 
 ## Projects
 
