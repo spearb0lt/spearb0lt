@@ -223,6 +223,7 @@ https://www.researchgate.net/profile/Shubhro-Dev
 | :-- | :-: |
 | <a href="https://github.com/pandas-dev/pandas-stubs"><img src="assets/repo-pandas-dev-pandas-stubs.svg" height="32" alt="pandas-dev/pandas-stubs"></a> | <a href="https://github.com/pandas-dev/pandas-stubs/pulls?q=is%3Apr+author%3Aspearb0lt+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Aspearb0lt%20repo%3Apandas-dev%2Fpandas-stubs&label=&color=8957e5&style=for-the-badge" alt="merged PRs in pandas-dev/pandas-stubs"></a> |
 | <a href="https://github.com/sktime/skpro"><img src="assets/repo-sktime-skpro.svg" height="32" alt="sktime/skpro"></a> | <a href="https://github.com/sktime/skpro/pulls?q=is%3Apr+author%3Aspearb0lt+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Aspearb0lt%20repo%3Asktime%2Fskpro&label=&color=8957e5&style=for-the-badge" alt="merged PRs in sktime/skpro"></a> |
+| <a href="https://github.com/sktime/sktime"><img src="assets/repo-sktime-skpro.svg" height="32" alt="sktime/sktime"></a> | <a href="https://github.com/sktime/sktime/pulls?q=is%3Apr+author%3Aspearb0lt+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Aspearb0lt%20repo%3Asktime%2Fsktime&label=&color=8957e5&style=for-the-badge" alt="merged PRs in sktime/sktime"></a> |
 
 </details>
 
